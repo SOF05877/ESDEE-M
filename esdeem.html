@@ -1,0 +1,105 @@
+<style>
+  /* Base hardening */
+  #sd-quicknotes, #sd-quicknotes *{ box-sizing:border-box; }
+  #sd-quicknotes{ background:#111827; color:#e5e7eb; } /* lighter dark */
+  #sd-quicknotes a{ color:#e5e7eb !important; text-decoration:none !important; }
+  #sd-quicknotes a:hover{ opacity:.95; }
+
+  /* Cards */
+  #sd-quicknotes .sd-card{
+    border:1px solid #2b3a55;
+    border-radius:16px;
+    background:#162238;              /* lighter than before */
+    padding:14px;
+    box-shadow:0 1px 0 rgba(0,0,0,.25);
+  }
+
+  /* Quick Jump "bar" evenly spaced */
+  #sd-quicknotes .sd-jump{
+    display:grid;
+    grid-template-columns:repeat(5, minmax(0, 1fr));
+    gap:8px;
+  }
+  #sd-quicknotes .sd-chip{
+    display:block;
+    text-align:center;
+    font-size:12px;
+    padding:10px 10px;
+    border-radius:12px;
+    border:1px solid #2b3a55;
+    background:#101a2e;
+    color:#e5e7eb !important;
+    white-space:nowrap;
+  }
+
+  /* Tiles: equal height + aligned Open buttons */
+  #sd-quicknotes .sd-tiles{
+    display:grid;
+    grid-template-columns:repeat(12, 1fr);
+    gap:12px;
+    margin-bottom:14px;
+  }
+  #sd-quicknotes .sd-tilewrap{
+    grid-column:span 12;
+  }
+
+  /* each tile becomes a flex column so the bottom action is always aligned */
+  #sd-quicknotes .sd-tile{
+    display:flex;
+    flex-direction:column;
+    height:100%;
+    min-height:96px;
+  }
+
+  #sd-quicknotes .sd-tile-top{
+    display:flex;
+    align-items:flex-start;
+    gap:10px;
+  }
+
+  /* this gives your description a consistent area so Open aligns perfectly */
+  #sd-quicknotes .sd-tile-text{
+    flex:1;
+    min-height:42px; /* adjust 38–54 if you want */
+  }
+
+  /* Open pinned to bottom */
+  #sd-quicknotes .sd-tile-bottom{
+    margin-top:auto;
+    display:flex;
+    justify-content:flex-end;
+    padding-top:10px;
+  }
+
+  #sd-quicknotes .sd-open{
+    display:inline-block;
+    font-size:12px;
+    padding:6px 10px;
+    border-radius:999px;
+    border:1px solid #2b3a55;
+    background:#101a2e;
+    color:#e5e7eb !important;
+  }
+
+  /* Badge */
+  #sd-quicknotes .sd-badge{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:34px;height:34px;
+    border-radius:12px;
+    font-weight:800;
+  }
+
+  /* Pills (owner/updated/version) */
+  #sd-quicknotes .sd-pill{
+    display:inline-block;
+    font-size:12px;
+    padding:6px 10px;
+    border:1px solid #2b3a55;
+    border-radius:999px;
+    background:#101a2e;
+    color:#cbd5e1 !important;
+    white-space:nowrap;
+  }
+</style>
